@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MYCORISE MUSHROOM FARM - Premium White Oyster Mushrooms (२५० ग्रॅम - ₹१००)</title>
+  <meta name="description" content="Locally cultivated, fresh, pesticide-free White Oyster Mushrooms (Pleurotus ostreatus). ₹100 for 250g. Order online via PhonePe QR & WhatsApp +91 9420562490.">
+  <meta name="keywords" content="Mycorise Mushroom Farm, White Oyster Mushrooms, Pleurotus ostreatus, Fresh Mushrooms, Maharashtra Mushroom Farm, Buy Mushrooms, PhonePe Payment">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="mycorise_logo.jpg">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "MYCORISE MUSHROOM FARM",
+    "image": "mycorise_logo.jpg",
+    "telephone": "+919420562490",
+    "priceRange": "₹100",
+    "description": "Locally grown, premium pesticide-free White Oyster Mushrooms cultivated with care.",
+    "currenciesAccepted": "INR",
+    "paymentAccepted": "PhonePe, UPI, Cash"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- =========================================================
+       3D SCROLL PROGRESS BAR
+       ========================================================= -->
+  <div id="scroll-progress-bar"></div>
+
+  <!-- =========================================================
+       3D MUSHROOM PARTICLES CANVAS (INTERACTIVE BACKGROUND)
+       ========================================================= -->
+  <canvas id="mushroom-particles-canvas"></canvas>
+
+  <!-- =========================================================
+       HEADER & NAVIGATION
+       ========================================================= -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#hero" class="logo-wrapper">
+        <img src="mycorise_logo.jpg" alt="MYCORISE MUSHROOM FARM Logo" class="logo-img">
+        <div class="logo-text">
+          <span class="brand-name">MYCORISE</span>
+          <span class="brand-tagline">MUSHROOM FARM</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link"><span data-lang="en">Home</span><span data-lang="mr">मुख्य पृष्ठ</span></a></li>
+          <li><a href="#logo-spotlight" class="nav-link"><span data-lang="en">About Brand</span><span data-lang="mr">फार्म बद्दल</span></a></li>
+          <li><a href="#product" class="nav-link"><span data-lang="en">Product</span><span data-lang="mr">उत्पादन</span></a></li>
+          <li><a href="#gallery" class="nav-link"><span data-lang="en">Gallery</span><span data-lang="mr">गॅलरी</span></a></li>
+          <li><a href="#comparison" class="nav-link"><span data-lang="en">Why Oyster?</span><span data-lang="mr">ऑयस्टर का?</span></a></li>
+          <li><a href="#health" class="nav-link"><span data-lang="en">Health</span><span data-lang="mr">आरोग्य</span></a></li>
+          <li><a href="#recipes" class="nav-link"><span data-lang="en">Recipes</span><span data-lang="mr">पाककृती</span></a></li>
+          <li><a href="#faq" class="nav-link"><span data-lang="en">FAQ & Help</span><span data-lang="mr">चौकशी व प्रश्नोत्तरे</span></a></li>
+          <li><a href="#order" class="nav-link"><span data-lang="en">Order & Pay</span><span data-lang="mr">ऑर्डर आणि पेमेंट</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Bilingual Switcher -->
+        <div class="lang-switcher">
+          <button id="btn-lang-en" class="lang-btn active">English 🇬🇧</button>
+          <button id="btn-lang-mr" class="lang-btn">मराठी 🇮🇳</button>
+        </div>
+
+        <a href="#order" class="btn btn-primary">
+          🛒 <span data-lang="en">Shop Now</span><span data-lang="mr">ऑर्डर करा</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Live Daily Harvest Status Bar -->
+  <div class="harvest-status-bar">
+    <div class="container harvest-status-container">
+      <div>
+        <span class="harvest-live-dot"></span>
+        <strong data-lang="en">DAILY HARVEST LIVE:</strong>
+        <strong data-lang="mr">आजची ताजी काढणी:</strong>
+        <span data-lang="en">Freshly harvested today | Next batch packing in 2 hours</span>
+        <span data-lang="mr">आजच सकाळी काढलेले ताजे मशरूम | डिलिव्हरीसाठी सज्ज</span>
+      </div>
+      <div>
+        📞 <a href="tel:+919420562490" style="color:var(--accent-gold); font-weight:700; text-decoration:none;">+91 9420562490</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       HERO SECTION WITH 3D TILT FRAME
+       ========================================================= -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content reveal reveal-left">
+        <span class="badge badge-gold">
+          🌿 <span data-lang="en">100% Locally Cultivated & Fresh</span>
+          <span data-lang="mr">१००% नैसर्गिक आणि स्थानिक शेती</span>
+        </span>
+
+        <h1 class="hero-headline">
+          <span data-lang="en">Taste the Forest, Grown for Your Table.</span>
+          <span data-lang="mr">जंगलाची नैसर्गिक चव, थेट तुमच्या ताटात!</span>
+        </h1>
+
+        <p class="hero-subheadline">
+          <span data-lang="en">Premium, locally grown White Oyster Mushrooms cultivated with care at Mycorise Mushroom Farm. Exceptional gourmet flavor and peak freshness you can taste in every bite.</span>
+          <span data-lang="mr">मायकोराईज मशरूम फार्म येथे अत्यंत काळजीपूर्वक पिकवलेले प्रीमियम व्हाईट ऑयस्टर मशरूम. उत्तम चव आणि सर्वोच्च ताजेपणा प्रत्येक घासात अनुभवा.</span>
+        </p>
+
+        <!-- Price Highlight Banner -->
+        <div class="price-hero-badge">
+          <div>
+            <div class="price-hero-tag">₹100</div>
+            <div class="price-hero-weight" data-lang="en">per 250g pack (+ ₹50 std. delivery*)</div>
+            <div class="price-hero-weight" data-lang="mr">प्रती २५० ग्रॅम पॅक (+ ५०₹ डिलिव्हरी)</div>
+          </div>
+          <a href="#order" class="btn btn-gold">
+            <span data-lang="en">Buy Fresh Pack</span>
+            <span data-lang="mr">आत्ताच खरेदी करा</span>
+          </a>
+        </div>
+
+        <div class="hero-cta-group">
+          <a href="https://wa.me/919420562490?text=Hello%20Mycorise%20Mushroom%20Farm!%20I%20want%20to%20order%20fresh%20mushrooms." class="btn btn-whatsapp" target="_blank">
+            💬 <span data-lang="en">Order on WhatsApp</span><span data-lang="mr">व्हाट्सअँपवर ऑर्डर करा</span>
+          </a>
+          <!-- Dedicated WhatsApp Queries Button -->
+          <a href="https://wa.me/919420562490?text=Hello%20Mycorise%20Mushroom%20Farm!%20I%20have%20a%20query%20regarding%20mushrooms." class="btn btn-outline" target="_blank">
+            ❓ <span data-lang="en">Ask a Query</span><span data-lang="mr">काही चौकशी करायची आहे?</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal reveal-right">
+        <div class="hero-img-wrapper" data-tilt>
+          <img src="banner_pack_100.jpg" alt="Mycorise Premium White Oyster Mushroom 250g Pack Banner ₹100" class="hero-img zoomable-img">
+        </div>
+        <div class="hero-floating-badge">
+          <div class="floating-icon">👨‍🍳</div>
+          <div>
+            <strong data-lang="en">Chef-Approved Quality</strong>
+            <strong data-lang="mr">शेफ-मान्य गुणवत्ता</strong>
+            <p style="font-size:0.8rem; color:var(--accent-gold-light);" data-lang="en">Hand-picked at peak harvest</p>
+            <p style="font-size:0.8rem; color:var(--accent-gold-light);" data-lang="mr">योग्य वेळी हाताने काढलेले</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       GIANT LOGO SPOTLIGHT SECTION (3D EMBLEM)
+       ========================================================= -->
+  <section id="logo-spotlight" class="giant-logo-section">
+    <div class="container giant-logo-container reveal reveal-zoom">
+      <span class="badge badge-gold" data-lang="en">Our Official Farm Emblem</span>
+      <span class="badge badge-gold" data-lang="mr">आमचे अधिकृत लोगो बोधचिन्ह</span>
+
+      <div class="giant-logo-frame" data-tilt>
+        <img src="mycorise_logo.jpg" alt="MYCORISE MUSHROOM FARM Big Logo" class="giant-logo-img zoomable-img">
+      </div>
+
+      <h2 class="giant-logo-heading">MYCORISE MUSHROOM FARM</h2>
+      <p class="giant-logo-tagline" data-lang="en">
+        Cultivating health, purity, and culinary delight. Locally harvested White Oyster Mushrooms delivered straight from our sustainable farm to your kitchen.
+      </p>
+      <p class="giant-logo-tagline" data-lang="mr">
+        आरोग्य, शुद्धता आणि उत्तम चवीची जोड. आमच्या शेतातून थेट तुमच्या स्वयंपाकघरापर्यंत पोहोचवणारे ताजे सेंद्रिय मशरूम.
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FEATURES / PILLARS BAR
+       ========================================================= -->
+  <section class="features-bar">
+    <div class="container features-grid">
+      <div class="feature-item reveal reveal-left">
+        <div class="feature-icon">🌱</div>
+        <div>
+          <h3 class="feature-title" data-lang="en">Locally Cultivated</h3>
+          <h3 class="feature-title" data-lang="mr">स्थानिक शेती</h3>
+          <p class="feature-desc" data-lang="en">Grown right here, ensuring zero food miles and maximum freshness on your plate.</p>
+          <p class="feature-desc" data-lang="mr">इथेच स्थानिक पातळीवर पिकवलेले, जेणेकरून तुम्हाला मिळेल सर्वात ताजे मशरूम.</p>
+        </div>
+      </div>
+
+      <div class="feature-item reveal">
+        <div class="feature-icon">🛡️</div>
+        <div>
+          <h3 class="feature-title" data-lang="en">Pesticide-Free</h3>
+          <h3 class="feature-title" data-lang="mr">कीटकनाशकमुक्त</h3>
+          <p class="feature-desc" data-lang="en">Cultivated in a clean, controlled environment so you get pure, natural goodness.</p>
+          <p class="feature-desc" data-lang="mr">स्वच्छ आणि नियंत्रित वातावरणात पिकवलेले, १००% शुद्ध आणि नैसर्गिक.</p>
+        </div>
+      </div>
+
+      <div class="feature-item reveal reveal-right">
+        <div class="feature-icon">⭐</div>
+        <div>
+          <h3 class="feature-title" data-lang="en">Chef-Approved Quality</h3>
+          <h3 class="feature-title" data-lang="mr">उत्कृष्ट गुणवत्ता</h3>
+          <p class="feature-desc" data-lang="en">Carefully hand-picked to ensure you only get the most beautiful, pristine caps.</p>
+          <p class="feature-desc" data-lang="mr">अत्यंत काळजीपूर्वक निवडलेले सुंदर आणि ताजे व्हाईट ऑयस्टर मशरूम.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PRODUCT FEATURE SECTION
+       ========================================================= -->
+  <section id="product" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-green" data-lang="en">Gourmet Culinary Delight</span>
+        <span class="badge badge-green" data-lang="mr">उत्कृष्ट खवय्यांसाठी मेजवानी</span>
+        <h2 class="section-title">
+          <span data-lang="en">Premium White Oyster Mushrooms</span>
+          <span data-lang="mr">प्रीमियम व्हाईट ऑयस्टर मशरूम</span>
+        </h2>
+        <p class="section-subtitle" data-lang="en">Pleurotus ostreatus — recognized by striking shelf-like appearance and pristine, creamy-white caps.</p>
+        <p class="section-subtitle" data-lang="mr">प्ल्युरोटस ऑस्ट्रियाटस — आकर्षक पांढऱ्या रंगाच्या टोप्या आणि अप्रतिम चवीसाठी प्रसिद्ध.</p>
+      </div>
+
+      <div class="product-card reveal reveal-zoom" data-tilt>
+        <div class="product-card-img-col">
+          <img src="oyster_pack.jpg" alt="White Oyster Mushrooms Punnet Pack 250g" class="product-card-img zoomable-img">
+        </div>
+        <div class="product-card-content">
+          <span class="badge badge-gold" data-lang="en">Fresh 250g Punnet</span>
+          <span class="badge badge-gold" data-lang="mr">ताजा २५० ग्रॅम पॅक</span>
+          
+          <h3 class="product-title" data-lang="en">White Oyster Mushrooms (Pleurotus ostreatus)</h3>
+          <h3 class="product-title" data-lang="mr">व्हाईट ऑयस्टर मशरूम (२५० ग्रॅम)</h3>
+
+          <div class="product-price-row">
+            <span class="product-price">₹100</span>
+            <span class="product-unit" data-lang="en">/ 250g Pack (+ ₹50 std. delivery*)</span>
+            <span class="product-unit" data-lang="mr">/ २५० ग्रॅम पॅक (+ ५०₹ डिलिव्हरी*)</span>
+          </div>
+
+          <div class="product-attributes">
+            <div class="attr-item">
+              <span class="attr-icon">✨</span>
+              <div class="attr-text">
+                <strong data-lang="en">Flavor Profile:</strong><span data-lang="en"> Delicate, mild, and slightly sweet with subtle earthy and nutty undertones.</span>
+                <strong data-lang="mr">चव:</strong><span data-lang="mr"> हलकी, किंचित गोडसर आणि छान मातीचा व सुक्या मेव्याचा नैसर्गिक सुगंध.</span>
+              </div>
+            </div>
+
+            <div class="attr-item">
+              <span class="attr-icon">🥩</span>
+              <div class="attr-text">
+                <strong data-lang="en">Texture:</strong><span data-lang="en"> Tender, velvety, and meaty texture when cooked—perfect focal point for plant-based dishes.</span>
+                <strong data-lang="mr">पोत (Texture):</strong><span data-lang="mr"> शिजवल्यावर मऊ, रेशमी आणि मांसाहारी पदार्थांसारखी उत्तम रचना.</span>
+              </div>
+            </div>
+
+            <div class="attr-item">
+              <span class="attr-icon">🍳</span>
+              <div class="attr-text">
+                <strong data-lang="en">Culinary Use:</strong><span data-lang="en"> Absorbs flavors beautifully. Ideal for stir-fries, soups, risottos, pasta, and grilling.</span>
+                <strong data-lang="mr">वापर:</strong><span data-lang="mr"> मसाल्यांची चव छान शोषून घेते. स्टिर-फाय, पास्ता, सूप, भाजी आणि ग्रिलिंगसाठी सर्वोत्तम.</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#order" class="btn btn-primary" style="width: fit-content;">
+            🛒 <span data-lang="en">Order Fresh Punnet</span><span data-lang="mr">आत्ताच ऑर्डर करा</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FARM & CULINARY GALLERY SHOWCASE (6-PANEL COLLAGE)
+       ========================================================= -->
+  <section id="gallery" class="section" style="background:#F7F4EE;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-gold" data-lang="en">Visual Gallery</span>
+        <span class="badge badge-gold" data-lang="mr">चित्रदालन</span>
+        <h2 class="section-title">
+          <span data-lang="en">From Our Farm to Your Kitchen</span>
+          <span data-lang="mr">आमच्या शेतातून थेट तुमच्या स्वयंपाकघरापर्यंत</span>
+        </h2>
+        <p class="section-subtitle" data-lang="en">Click on the image below to view our full resolution farm harvest and culinary creations!</p>
+        <p class="section-subtitle" data-lang="mr">आमच्या शेतातील काढणी आणि स्वादिष्ट पाककृतींचा मोठा फोटो पाहण्यासाठी खालील प्रतिमेवर क्लिक करा!</p>
+      </div>
+
+      <div class="gallery-showcase-box reveal reveal-zoom" data-tilt>
+        <img src="collage_grid.jpg" alt="Mycorise Mushroom Farm Harvest and Culinary Cooking Collage" class="gallery-img zoomable-img">
+        <div class="zoom-overlay-hint">🔍 <span data-lang="en">Click to Enlarge</span><span data-lang="mr">मोठा फोटो पाहण्यासाठी क्लिक करा</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       COMPARISON TABLE SECTION (WHITE OYSTER VS BUTTON MUSHROOMS)
+       ========================================================= -->
+  <section id="comparison" class="section comparison-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-green" data-lang="en">Nutritional Superiority</span>
+        <span class="badge badge-green" data-lang="mr">पोषक घटकांची तुलना</span>
+        <h2 class="section-title">
+          <span data-lang="en">White Oyster vs Traditional Button Mushrooms</span>
+          <span data-lang="mr">व्हाईट ऑयस्टर विरुद्ध नेहमीचे बटण मशरूम</span>
+        </h2>
+      </div>
+
+      <div class="comparison-table-wrapper reveal reveal-zoom">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th data-lang="en">Feature / Nutritional Benefit</th>
+              <th data-lang="mr">वैशिष्ट्य / पोषक घटक</th>
+              <th class="highlight-col" data-lang="en">🌿 Mycorise White Oyster</th>
+              <th class="highlight-col" data-lang="mr">🌿 मायकोराईज व्हाईट ऑयस्टर</th>
+              <th data-lang="en">Button Mushrooms</th>
+              <th data-lang="mr">साधे बटण मशरूम</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-lang="en"><strong>Beta-Glucan Immunity Content</strong></td>
+              <td data-lang="mr"><strong>रोगप्रतिकारक शक्ती (Beta-glucans)</strong></td>
+              <td style="color:var(--primary); font-weight:700;" data-lang="en">Very High (Functional Superfood)</td>
+              <td style="color:var(--primary); font-weight:700;" data-lang="mr">अत्यंत उच्च (सुपरफूड)</td>
+              <td data-lang="en">Moderate</td>
+              <td data-lang="mr">मध्यम</td>
+            </tr>
+            <tr>
+              <td data-lang="en"><strong>Ergothioneine Antioxidants</strong></td>
+              <td data-lang="mr"><strong>अँटीऑक्सिडंट्स (Ergothioneine)</strong></td>
+              <td style="color:var(--primary); font-weight:700;" data-lang="en">Rich Protection</td>
+              <td style="color:var(--primary); font-weight:700;" data-lang="mr">भरपूर प्रमाणात</td>
+              <td data-lang="en">Low</td>
+              <td data-lang="mr">कमी</td>
+            </tr>
+            <tr>
+              <td data-lang="en"><strong>Culinary Texture</strong></td>
+              <td data-lang="mr"><strong>शिजवल्यावर पोत (Texture)</strong></td>
+              <td style="color:var(--primary); font-weight:700;" data-lang="en">Velvety & Meaty (Chef Favorite)</td>
+              <td style="color:var(--primary); font-weight:700;" data-lang="mr">मऊ, रेशमी आणि मांसाहारी सारखी चव</td>
+              <td data-lang="en">Spongy / Soft</td>
+              <td data-lang="mr">साधारण स्पंजी</td>
+            </tr>
+            <tr>
+              <td data-lang="en"><strong>Flavor Absorption</strong></td>
+              <td data-lang="mr"><strong>मसाल्याची चव शोषण्याची क्षमता</strong></td>
+              <td style="color:var(--primary); font-weight:700;" data-lang="en">Absorbs sauces & garlic butter perfectly</td>
+              <td style="color:var(--primary); font-weight:700;" data-lang="mr">बटर आणि मसाल्यांची चव उत्तम शोषून घेते</td>
+              <td data-lang="en">Releases excess water</td>
+              <td data-lang="mr">जास्त पाणी सोडते</td>
+            </tr>
+            <tr>
+              <td data-lang="en"><strong>Pesticide Cultivation</strong></td>
+              <td data-lang="mr"><strong>कीटकनाशकांचा वापर</strong></td>
+              <td style="color:var(--primary); font-weight:700;" data-lang="en">100% Pesticide-Free Environment</td>
+              <td style="color:var(--primary); font-weight:700;" data-lang="mr">१००% कीटकनाशकमुक्त वातावरण</td>
+              <td data-lang="en">Varies</td>
+              <td data-lang="mr">वेगवेगळे</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       HEALTH BENEFITS SECTION
+       ========================================================= -->
+  <section id="health" class="section health-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-gold" data-lang="en">Superfood & Functional Food</span>
+        <span class="badge badge-gold" data-lang="mr">आरोग्यदायी सुपरफूड</span>
+        <h2 class="section-title">
+          <span data-lang="en">Key Health Benefits</span>
+          <span data-lang="mr">आरोग्यदायी फायदे</span>
+        </h2>
+        <p class="section-subtitle" data-lang="en">Oyster mushrooms offer powerful health benefits beyond basic nutrition.</p>
+        <p class="section-subtitle" data-lang="mr">ऑयस्टर मशरूम केवळ चवदारच नाहीत तर शरीरासाठी अत्यंत गुणकारी आहेत.</p>
+      </div>
+
+      <div class="health-grid">
+        <!-- Benefit 1 -->
+        <div class="health-card reveal" data-tilt>
+          <div class="health-icon-box">🥗</div>
+          <h3 class="health-card-title" data-lang="en">Nutrient-Dense & Low Calorie</h3>
+          <h3 class="health-card-title" data-lang="mr">पोषक तत्वांनी समृद्ध व कमी कॅलरी</h3>
+          <p class="health-card-desc" data-lang="en">Packed with essential nutrients while being low in calories and fat. Excellent source of dietary fiber and plant-based protein.</p>
+          <p class="health-card-desc" data-lang="mr">कमी फॅट्स आणि कमी कॅलरीसह उच्च फायबर आणि वनस्पती-आधारित प्रथिनांचा (Protein) उत्तम स्त्रोत.</p>
+        </div>
+
+        <!-- Benefit 2 -->
+        <div class="health-card reveal" data-tilt>
+          <div class="health-icon-box">💊</div>
+          <h3 class="health-card-title" data-lang="en">Rich in B-Vitamins & Minerals</h3>
+          <h3 class="health-card-title" data-lang="mr">व्हिटॅमिन बी आणि खनिजे</h3>
+          <p class="health-card-desc" data-lang="en">Loaded with Niacin & Riboflavin for energy production, plus vital minerals like Potassium, Iron, Zinc, and Selenium.</p>
+          <p class="health-card-desc" data-lang="mr">ऊर्जा वाढवण्यासाठी व्हिटॅमिन बी (नायसिन, रिबोफ्लेविन), पोटॅशियम, लोह, जस्त (Zinc) आणि सेलेनियमने समृद्ध.</p>
+        </div>
+
+        <!-- Benefit 3 -->
+        <div class="health-card reveal" data-tilt>
+          <div class="health-icon-box">🛡️</div>
+          <h3 class="health-card-title" data-lang="en">Immune System Support</h3>
+          <h3 class="health-card-title" data-lang="mr">रोगप्रतिकारक शक्ती वाढवते</h3>
+          <p class="health-card-desc" data-lang="en">Contains <strong>Beta-Glucans</strong>, a specialized fiber proven to stimulate and support a resilient immune system.</p>
+          <p class="health-card-desc" data-lang="mr">यामध्ये <strong>बीटा-ग्लुकन्स (Beta-glucans)</strong> असतात जे शरीराची प्रतिकारशक्ती मजबूत करतात.</p>
+        </div>
+
+        <!-- Benefit 4 -->
+        <div class="health-card reveal" data-tilt>
+          <div class="health-icon-box">🧪</div>
+          <h3 class="health-card-title" data-lang="en">Antioxidant Powerhouse</h3>
+          <h3 class="health-card-title" data-lang="mr">अँटीऑक्सिडंट्सने परिपूर्ण</h3>
+          <p class="health-card-desc" data-lang="en">Rich in <strong>Ergothioneine</strong> antioxidants that protect cells from damage and significantly reduce inflammation.</p>
+          <p class="health-card-desc" data-lang="mr"><strong>अर्गोथिओनिन (Ergothioneine)</strong> नावाचे शक्तिशाली अँटीऑक्सिडंट पेशींचे रक्षण करते.</p>
+        </div>
+
+        <!-- Benefit 5 -->
+        <div class="health-card reveal" data-tilt>
+          <div class="health-icon-box">❤️</div>
+          <h3 class="health-card-title" data-lang="en">Heart Health & Zero Cholesterol</h3>
+          <h3 class="health-card-title" data-lang="mr">हृदयाचे आरोग्य</h3>
+          <p class="health-card-desc" data-lang="en">Naturally cholesterol-free, containing active compounds shown to help lower cholesterol levels and foster cardiovascular wellness.</p>
+          <p class="health-card-desc" data-lang="mr">नॅचरल कोलेस्ट्रॉल-फ्री! कोलेस्ट्रॉल कमी करण्यास आणि हृदयाचे आरोग्य राखण्यास मदत करते.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       RECIPE & COOKING INSPIRATION SECTION
+       ========================================================= -->
+  <section id="recipes" class="section" style="background:#FAF8F5;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-gold" data-lang="en">Quick Cooking Tips</span>
+        <span class="badge badge-gold" data-lang="mr">बनवण्याची सोपी पद्धत</span>
+        <h2 class="section-title">
+          <span data-lang="en">How to Enjoy Them</span>
+          <span data-lang="mr">कसे बनवावे आणि आस्वाद कसा घ्यावा?</span>
+        </h2>
+        <p class="section-subtitle" data-lang="en">Pro Chef Tip: Don't wash them in water—just wipe clean! Tear them gently by hand instead of slicing to preserve their beautiful natural texture.</p>
+        <p class="section-subtitle" data-lang="mr">महत्त्वाची टीप: मशरूम पाण्यात धुवू नका — फक्त स्वच्छ कपड्याने पुसून घ्या! कापण्याऐवजी हाताने अलगद तुकडे करा जेणेकरून त्याची मूळ रचना टिकून राहील.</p>
+      </div>
+
+      <div class="recipes-grid">
+        <!-- Recipe 1 -->
+        <div class="recipe-card reveal reveal-left" data-tilt>
+          <img src="sauteed_mushrooms.png" alt="Sautéed Butter Garlic White Oyster Mushrooms" class="recipe-img zoomable-img">
+          <div class="recipe-body">
+            <h3 class="recipe-title">
+              <span data-lang="en">Golden Butter Garlic Sauté</span>
+              <span data-lang="mr">बटर गार्लिक फ्राय मशरूम</span>
+            </h3>
+            <p style="font-size:0.9rem; color:var(--text-muted);" data-lang="en">The classic preparation that highlights their natural velvety texture.</p>
+            <p style="font-size:0.9rem; color:var(--text-muted);" data-lang="mr">मशरूमची मूळ चव आणि रचना अनुभवण्यासाठी सर्वात लोकप्रिय पद्धत.</p>
+            
+            <ul class="recipe-steps">
+              <li class="recipe-step-item">
+                <span class="step-num">1</span>
+                <span data-lang="en">Wipe 250g Mycorise mushrooms clean and tear into rustic strips.</span>
+                <span data-lang="mr">२५० ग्रॅम मायकोराईज मशरूम कपड्याने पुसून हाताने लांब तुकडे करा.</span>
+              </li>
+              <li class="recipe-step-item">
+                <span class="step-num">2</span>
+                <span data-lang="en">Heat butter or olive oil in a skillet over high heat. Add minced garlic.</span>
+                <span data-lang="mr">पॅनमध्ये बटर किंवा तेल गरम करून त्यात बारीक चिरलेला लसूण घाला.</span>
+              </li>
+              <li class="recipe-step-item">
+                <span class="step-num">3</span>
+                <span data-lang="en">Sauté until mushrooms develop a rich, golden-brown crust. Season with sea salt and black pepper.</span>
+                <span data-lang="mr">मशरूम सोनेरी-तपकिरी होईपर्यंत परता. चवीनुसार मीठ आणि काळी मिरी घाला.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Recipe 2 -->
+        <div class="recipe-card reveal reveal-right" data-tilt>
+          <img src="creamy_soup.png" alt="Creamy White Oyster Mushroom Soup" class="recipe-img zoomable-img">
+          <div class="recipe-body">
+            <h3 class="recipe-title">
+              <span data-lang="en">Creamy Mushroom Soup / Garlic Pasta</span>
+              <span data-lang="mr">क्रीमी मशरूम सूप किंवा पास्ता</span>
+            </h3>
+            <p style="font-size:0.9rem; color:var(--text-muted);" data-lang="en">A rich gourmet meal ideal for cozy dinners or special occasions.</p>
+            <p style="font-size:0.9rem; color:var(--text-muted);" data-lang="mr">विशेष प्रसंगी किंवा संध्याकाळच्या जेवणासाठी उत्तम पौष्टिक पर्याय.</p>
+            
+            <ul class="recipe-steps">
+              <li class="recipe-step-item">
+                <span class="step-num">1</span>
+                <span data-lang="en">Sauté onions, herbs, and torn mushrooms until caramelized.</span>
+                <span data-lang="mr">कांदा, हर्ब्स आणि मशरूम छान शिजवून घ्या.</span>
+              </li>
+              <li class="recipe-step-item">
+                <span class="step-num">2</span>
+                <span data-lang="en">Add vegetable stock, simmer gently, then blend until silky smooth.</span>
+                <span data-lang="mr">व्हेज स्टॉक घालून मंद आचेवर उकळा आणि आवश्यकतेनुसार ब्लेंड करा.</span>
+              </li>
+              <li class="recipe-step-item">
+                <span class="step-num">3</span>
+                <span data-lang="en">Finish with fresh cream or coconut milk and serve warm with toasted bread.</span>
+                <span data-lang="mr">ताजी साय किंवा नारळाचे दूध घालून गरमागरम ब्रेडसोबत सर्व्ह करा.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TESTIMONIALS SECTION (CHEF & REVIEWS)
+       ========================================================= -->
+  <section id="testimonials" class="section testimonials-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-gold" data-lang="en">Customer Love</span>
+        <span class="badge badge-gold" data-lang="mr">ग्राहकांचे अभिप्राय</span>
+        <h2 class="section-title">
+          <span data-lang="en">What Chefs & Home Cooks Say</span>
+          <span data-lang="mr">शेफ आणि खवय्यांची पहिली पसंती</span>
+        </h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Review 1 -->
+        <div class="testimonial-card reveal" data-tilt>
+          <div class="stars">★★★★★</div>
+          <p class="review-quote" data-lang="en">"The texture of Mycorise White Oyster Mushrooms is incomparable. When seared in garlic butter, it tastes better than any restaurant dish!"</p>
+          <p class="review-quote" data-lang="mr">"मायकोराईज मशरूमचा ताजेपणा अप्रतिम आहे. बटर आणि लसणात फ्राय केल्यावर त्याची चव अत्यंत अप्रतिम लागते!"</p>
+          <div class="reviewer-info">
+            <div class="reviewer-avatar">S</div>
+            <div>
+              <div class="reviewer-name">Chef Sameer K.</div>
+              <div class="reviewer-role" data-lang="en">Executive Culinary Chef</div>
+              <div class="reviewer-role" data-lang="mr">एग्झिक्युटिव्ह शेफ</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="testimonial-card reveal" data-tilt>
+          <div class="stars">★★★★★</div>
+          <p class="review-quote" data-lang="en">"Delivered super fresh! My family loves adding them to weekend pasta and stir-fries. Highly recommended local farm."</p>
+          <p class="review-quote" data-lang="mr">"सकाळी ऑर्डर केली आणि लगेच ताजे पॅक मिळाले. माझ्या घरात सगळ्यांना पास्ता आणि सूपमध्ये हे मशरूम खूप आवडतात."</p>
+          <div class="reviewer-info">
+            <div class="reviewer-avatar">P</div>
+            <div>
+              <div class="reviewer-name">Pooja Deshmukh</div>
+              <div class="reviewer-role" data-lang="en">Verified Buyer</div>
+              <div class="reviewer-role" data-lang="mr">नियमित ग्राहक</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="testimonial-card reveal" data-tilt>
+          <div class="stars">★★★★★</div>
+          <p class="review-quote" data-lang="en">"As a fitness enthusiast, finding pesticide-free, protein-dense fresh oyster mushrooms locally at ₹100 for 250g is a steal."</p>
+          <p class="review-quote" data-lang="mr">"फिटनेससाठी उच्च प्रोटिन आणि १००% कीटकनाशकमुक्त सेंद्रिय मशरूम योग्य दरात मिळतात."</p>
+          <div class="reviewer-info">
+            <div class="reviewer-avatar">R</div>
+            <div>
+              <div class="reviewer-name">Rohan Patil</div>
+              <div class="reviewer-role" data-lang="en">Fitness Coach</div>
+              <div class="reviewer-role" data-lang="mr">फिटनेस ट्रेनर</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DEDICATED CUSTOMER HELP & QUERIES BANNER
+       ========================================================= -->
+  <section class="section" style="background: linear-gradient(135deg, #1B3E2B 0%, #12231A 100%); color:#FFF; text-align:center;">
+    <div class="container reveal reveal-zoom">
+      <span class="badge badge-gold" data-lang="en">Direct Farm Support</span>
+      <span class="badge badge-gold" data-lang="mr">थेट फार्म मदत</span>
+      <h2 style="font-family:var(--font-en-heading); font-size:2.2rem; margin:0.75rem 0 1rem; color:var(--accent-gold-light);">
+        <span data-lang="en">Have Questions or Bulk Wholesale Enquiries?</span>
+        <span data-lang="mr">काही शंका किंवा बल्क ऑर्डरबद्दल चौकशी करायची आहे?</span>
+      </h2>
+      <p style="font-size:1.05rem; color:rgba(255,255,255,0.85); max-width:650px; margin:0 auto 1.75rem;">
+        <span data-lang="en">Chat directly with Mycorise Mushroom Farm owner on WhatsApp for cooking advice, delivery queries, or hotel wholesale pricing.</span>
+        <span data-lang="mr">रेसिपी टिप्स, डिलिव्हरी वेळेबद्दल माहिती किंवा हॉटेल्सच्या होलसेल ऑर्डरसाठी थेट व्हाट्सअँपवर चॅट करा.</span>
+      </p>
+      <a href="https://wa.me/919420562490?text=Hello%20Mycorise%20Mushroom%20Farm!%20I%20have%20a%20query%20regarding%20mushrooms." target="_blank" class="btn btn-whatsapp" style="font-size:1.05rem; padding:1rem 2.25rem;">
+        💬 <span data-lang="en">Chat on WhatsApp (+91 9420562490)</span>
+        <span data-lang="mr">व्हाट्सअँपवर चौकशी करा (+९१ ९४२०५६२४९०)</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FAQ ACCORDION SECTION
+       ========================================================= -->
+  <section id="faq" class="section faq-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-green" data-lang="en">Got Questions?</span>
+        <span class="badge badge-green" data-lang="mr">काही शंका आहेत?</span>
+        <h2 class="section-title">
+          <span data-lang="en">Frequently Asked Questions</span>
+          <span data-lang="mr">सतत विचारले जाणारे प्रश्न</span>
+        </h2>
+      </div>
+
+      <div class="faq-container reveal reveal-zoom">
+        <div class="faq-item active">
+          <button class="faq-question">
+            <span data-lang="en">How much are the delivery charges?</span>
+            <span data-lang="mr">डिलिव्हरी चार्ज किती आहे?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-lang="en">Standard delivery charge is <strong>₹50</strong> per order. Delivery charges may vary depending upon your exact delivery location.</p>
+            <p data-lang="mr">मानक डिलिव्हरी चार्ज प्रति ऑर्डर <strong>५०₹</strong> आहे. तुमच्या डिलिव्हरीच्या प्रत्यक्ष ठिकाणानुसार हे शुल्क थोडे बदलू शकते.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-lang="en">What is UTR Number and why is it required for ordering?</span>
+            <span data-lang="mr">UTR नंबर म्हणजे काय आणि तो ऑर्डरसाठी का आवश्यक आहे?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-lang="en">UTR (Unique Transaction Reference) or UPI Reference Number is the 12-digit transaction code shown in your PhonePe/GPay app after completing payment. Entering it helps us instantly verify and dispatch your order!</p>
+            <p data-lang="mr">UTR नंबर म्हणजे फोनपे किंवा जीपेने पेमेंट केल्यानंतर मिळणारा १२ अंकी ट्रान्सझॅक्शन आयडी. तो टाकल्यामुळे तुमची ऑर्डर लगेच व्हेरिफाय होऊन डिलिव्हर होते!</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-lang="en">How should I store White Oyster Mushrooms and what is the shelf life?</span>
+            <span data-lang="mr">मशरूम कसे स्टोअर करावे आणि ते किती दिवस टिकतात?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-lang="en">Keep them refrigerated in their breathable punnet pack. They stay fresh for 7 to 10 days. Avoid washing them before storage; only wipe clean right before cooking.</p>
+            <p data-lang="mr">मशरूम फ्रीजमध्ये त्यांच्या मूळ पॅकमध्ये ठेवा. ते ७ ते १० दिवस अगदी ताजे राहतात. साठवण्यापूर्वी धुवू नका, शिजवण्यापूर्वीच सुक्या कपड्याने पुसून घ्या.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-lang="en">Do you offer bulk orders for restaurants or events?</span>
+            <span data-lang="mr">रेस्टॉरंट किंवा मोठ्या कार्यक्रमांसाठी बल्क ऑर्डर मिळेल का?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-lang="en">Yes! We supply fresh daily harvests directly to chefs, hotels, and bulk buyers. Call or WhatsApp us directly at <strong>+91 9420562490</strong> for wholesale pricing.</p>
+            <p data-lang="mr">होय! आम्ही हॉटेल्स, शेफ आणि घरगुती कार्यक्रमांसाठी ताजी काढणी पुरवतो. होलसेल दरासाठी थेट <strong>+91 9420562490</strong> वर कॉल करा.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ORDER & PAYMENT SECTION (PHONEPE QR, UTR & WHATSAPP)
+       ========================================================= -->
+  <section id="order" class="section order-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="badge badge-gold" data-lang="en">Fast Local Delivery</span>
+        <span class="badge badge-gold" data-lang="mr">जलद डिलिव्हरी</span>
+        <h2 class="section-title" style="color:#FFF;">
+          <span data-lang="en">Order & Pay Online</span>
+          <span data-lang="mr">ऑर्डर करा आणि फोनपेने पेमेंट करा</span>
+        </h2>
+        <p class="section-subtitle" style="color:rgba(255,255,255,0.8);" data-lang="en">Scan PhonePe QR to Pay, enter your Name, Address & UTR Number to complete order on WhatsApp!</p>
+        <p class="section-subtitle" style="color:rgba(255,255,255,0.8);" data-lang="mr">फोनपे QR स्कॅन करा, तुमचे नाव, पत्ता आणि UTR नंबर टाकून व्हाट्सअँपवर ऑर्डर पाठवा!</p>
+      </div>
+
+      <div class="order-grid">
+        <!-- Order Calculator Box -->
+        <div class="order-box reveal reveal-left" data-tilt>
+          <h3 class="order-box-title">
+            <span data-lang="en">Select Pack Quantity</span>
+            <span data-lang="mr">पॅकची संख्या निवडा</span>
+          </h3>
+
+          <div class="calc-row">
+            <div>
+              <strong style="font-size:1.1rem; color:#FFF;" data-lang="en">White Oyster Pack (250g)</strong>
+              <strong style="font-size:1.1rem; color:#FFF;" data-lang="mr">व्हाईट ऑयस्टर पॅक (२५० ग्रॅम)</strong>
+              <p style="font-size:0.875rem; color:var(--accent-gold);" data-lang="en">₹100 per 250g punnet</p>
+              <p style="font-size:0.875rem; color:var(--accent-gold);" data-lang="mr">₹१०० प्रति २५० ग्रॅम</p>
+            </div>
+
+            <div class="qty-control">
+              <button id="qty-minus" class="qty-btn">-</button>
+              <span id="qty-val" class="qty-val">1</span>
+              <button id="qty-plus" class="qty-btn">+</button>
+            </div>
+          </div>
+
+          <!-- Customer Name Field (Mandatory) -->
+          <div style="margin-bottom: 1.25rem;">
+            <label style="display:block; font-size:0.9rem; margin-bottom:0.4rem; color:rgba(255,255,255,0.9);" data-lang="en">1. Your Full Name <span style="color:#FF6B6B;">*</span>:</label>
+            <label style="display:block; font-size:0.9rem; margin-bottom:0.4rem; color:rgba(255,255,255,0.9);" data-lang="mr">१. तुमचे पूर्ण नाव <span style="color:#FF6B6B;">*</span>:</label>
+            <input type="text" id="cust-name" required placeholder="e.g. Rahul Sharma" style="width:100%; padding:0.85rem 1rem; border-radius:var(--radius-sm); border:2px solid rgba(255,255,255,0.25); background:rgba(0,0,0,0.35); color:#FFF; font-size:1rem; outline:none; transition:border-color 0.3s ease;">
+            <small id="name-error-en" style="color:#FF6B6B; display:none; margin-top:0.35rem; font-size:0.85rem;" data-lang="en">⚠️ Please enter your name to proceed</small>
+            <small id="name-error-mr" style="color:#FF6B6B; display:none; margin-top:0.35rem; font-size:0.85rem;" data-lang="mr">⚠️ ऑर्डर देण्यासाठी नाव आवश्यक आहे</small>
+          </div>
+
+          <!-- Customer Delivery Address Field (Mandatory) -->
+          <div style="margin-bottom: 1.25rem;">
+            <label style="display:block; font-size:0.9rem; margin-bottom:0.4rem; color:rgba(255,255,255,0.9);" data-lang="en">2. Delivery Address / Area <span style="color:#FF6B6B;">*</span>:</label>
+            <label style="display:block; font-size:0.9rem; margin-bottom:0.4rem; color:rgba(255,255,255,0.9);" data-lang="mr">२. डिलिव्हरी पत्ता / परिसर <span style="color:#FF6B6B;">*</span>:</label>
+            <input type="text" id="cust-address" required placeholder="e.g. Flat 302, Model Colony, Shivajinagar" style="width:100%; padding:0.85rem 1rem; border-radius:var(--radius-sm); border:2px solid rgba(255,255,255,0.25); background:rgba(0,0,0,0.35); color:#FFF; font-size:1rem; outline:none; transition:border-color 0.3s ease;">
+            <small id="addr-error-en" style="color:#FF6B6B; display:none; margin-top:0.35rem; font-size:0.85rem;" data-lang="en">⚠️ Please enter your address to proceed</small>
+            <small id="addr-error-mr" style="color:#FF6B6B; display:none; margin-top:0.35rem; font-size:0.85rem;" data-lang="mr">⚠️ ऑर्डर देण्यासाठी पत्ता आवश्यक आहे</small>
+          </div>
+
+          <!-- PhonePe Payment UTR Field (Mandatory) -->
+          <div style="margin-bottom: 1.5rem;">
+            <label style="display:block; font-size:0.9rem; margin-bottom:0.4rem; color:rgba(255,255,255,0.9);" data-lang="en">3. Payment UTR / UPI Ref No. (After Scan & Pay) <span style="color:#FF6B6B;">*</span>:</label>
+            <label style="display:block; font-size:0.9rem; margin-bottom:0.4rem; color:rgba(255,255,255,0.9);" data-lang="mr">३. पेमेंट UTR / UTR नंबर (फोनपे पेमेंटनंतर) <span style="color:#FF6B6B;">*</span>:</label>
+            <input type="text" id="cust-utr" required inputmode="numeric" pattern="[0-9]*" maxlength="12" placeholder="e.g. 423819283746 (12-digit UTR)" style="width:100%; padding:0.85rem 1rem; border-radius:var(--radius-sm); border:2px solid rgba(255,255,255,0.25); background:rgba(0,0,0,0.35); color:#FFF; font-size:1rem; outline:none; transition:border-color 0.3s ease;">
+            <small id="utr-error-en" style="color:#FF6B6B; display:none; margin-top:0.35rem; font-size:0.85rem;" data-lang="en">⚠️ Please enter payment UTR / Ref No to verify order</small>
+            <small id="utr-error-mr" style="color:#FF6B6B; display:none; margin-top:0.35rem; font-size:0.85rem;" data-lang="mr">⚠️ पेमेंट यूटीआर (UTR) नंबर आवश्यक आहे</small>
+          </div>
+
+          <div class="total-price-box">
+            <div style="font-size:0.875rem; color:rgba(255,255,255,0.8);" data-lang="en">Net Weight: <span id="total-weight-val" style="color:#FFF; font-weight:700;">250g (1 x 250g punnet)</span></div>
+            <div style="font-size:0.875rem; color:rgba(255,255,255,0.8);" data-lang="mr">एकूण वजन: <span id="total-weight-val-mr" style="color:#FFF; font-weight:700;">२५० ग्रॅम</span></div>
+            
+            <div style="font-size:0.875rem; color:rgba(255,255,255,0.8); margin-top:0.3rem;" data-lang="en">Packs Subtotal: <span id="subtotal-price-val" style="color:var(--accent-gold); font-weight:700;">₹100</span></div>
+            <div style="font-size:0.875rem; color:rgba(255,255,255,0.8); margin-top:0.3rem;" data-lang="mr">मशरूम किंमत: <span id="subtotal-price-val-mr" style="color:var(--accent-gold); font-weight:700;">₹१००</span></div>
+
+            <div style="font-size:0.875rem; color:rgba(255,255,255,0.8); margin-top:0.3rem;" data-lang="en">Delivery Fee: <span style="color:#25D366; font-weight:700;">₹50 (Standard*)</span></div>
+            <div style="font-size:0.875rem; color:rgba(255,255,255,0.8); margin-top:0.3rem;" data-lang="mr">डिलिव्हरी शुल्क: <span style="color:#25D366; font-weight:700;">₹५० (मानक*)</span></div>
+
+            <div style="font-size:0.95rem; margin-top:0.6rem; color:#FFF; font-weight:700;" data-lang="en">Total Amount Payable:</div>
+            <div style="font-size:0.95rem; margin-top:0.6rem; color:#FFF; font-weight:700;" data-lang="mr">एकूण द्यावयाची रक्कम:</div>
+            <div id="total-price-val" class="total-price-val">₹150</div>
+            
+            <p style="font-size:0.78rem; color:rgba(255,255,255,0.6); margin-top:0.4rem;" data-lang="en">*Standard delivery ₹50 (may vary depending upon exact location)</p>
+            <p style="font-size:0.78rem; color:rgba(255,255,255,0.6); margin-top:0.4rem;" data-lang="mr">*मानक डिलिव्हरी शुल्क ५०₹ (ठिकाणानुसार बदलू शकते)</p>
+          </div>
+
+          <!-- Mandatory WhatsApp Order Button -->
+          <a id="whatsapp-order-btn" class="btn btn-whatsapp" style="width:100%; padding:1rem; text-align:center;">
+            <span id="wa-btn-text-en" data-lang="en">🔒 Fill Name, Address & UTR to Order</span>
+            <span id="wa-btn-text-mr" data-lang="mr">🔒 नाव, पत्ता आणि UTR नंबर टाका</span>
+          </a>
+        </div>
+
+        <!-- PhonePe Payment QR Box -->
+        <div class="qr-box reveal reveal-right" data-tilt>
+          <span class="badge badge-gold">PhonePe Accepted Here</span>
+          <h4 style="margin-top:0.5rem; font-size:1.25rem; color:var(--primary);">Scan & Pay Using PhonePe / UPI</h4>
+          <p style="font-size:0.875rem; color:var(--text-muted);">Account Name: <strong>Mr Nishant Vinayak Shelke</strong></p>
+
+          <img src="phonepe_qr.jpg" alt="PhonePe Payment QR Code Mr Nishant Vinayak Shelke" class="qr-img zoomable-img">
+
+          <div style="margin-top:0.5rem;">
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0.5rem;" data-lang="en">PhonePe / GPay / PayTM Number:</p>
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0.5rem;" data-lang="mr">फोनपे / जीपे नंबर:</p>
+
+            <div id="phone-copy" class="phone-copy-badge">
+              📞 +91 9420562490 📋
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       LIGHTBOX / MODAL ZOOM VIEWER
+       ========================================================= -->
+  <div id="lightbox-modal" class="lightbox-modal">
+    <button id="lightbox-close" class="lightbox-close">&times;</button>
+    <img id="lightbox-img" src="" alt="Zoomed view" class="lightbox-img">
+    <div id="lightbox-caption" class="lightbox-caption"></div>
+  </div>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo-wrapper">
+          <img src="mycorise_logo.jpg" alt="Mycorise Logo" style="height:50px; border-radius:6px;">
+          <div class="logo-text">
+            <span class="brand-name">MYCORISE</span>
+            <span class="brand-tagline" style="color:var(--accent-gold);">MUSHROOM FARM</span>
+          </div>
+        </div>
+        <p style="font-size:0.9rem;" data-lang="en">Harvested today, on your plate tonight. Premium, locally grown pesticide-free White Oyster Mushrooms cultivated with love.</p>
+        <p style="font-size:0.9rem;" data-lang="mr">आजच शेतातून काढलेले, आजच तुमच्या ताटात! सेंद्रिय आणि ताजे व्हाईट ऑयस्टर मशरूम.</p>
+      </div>
+
+      <div>
+        <h4 class="footer-title" data-lang="en">Quick Links</h4>
+        <h4 class="footer-title" data-lang="mr">महत्त्वाच्या लिंक्स</h4>
+        <ul class="footer-links">
+          <li><a href="#hero" data-lang="en">Home</a><a href="#hero" data-lang="mr">मुख्य पृष्ठ</a></li>
+          <li><a href="#logo-spotlight" data-lang="en">Brand Emblem</a><a href="#logo-spotlight" data-lang="mr">ब्रँड बोधचिन्ह</a></li>
+          <li><a href="#product" data-lang="en">Product Feature</a><a href="#product" data-lang="mr">उत्पादन माहिती</a></li>
+          <li><a href="#gallery" data-lang="en">Farm Gallery</a><a href="#gallery" data-lang="mr">गॅलरी</a></li>
+          <li><a href="#recipes" data-lang="en">Cooking Recipes</a><a href="#recipes" data-lang="mr">पाककृती</a></li>
+          <li><a href="#faq" data-lang="en">FAQ & Help</a><a href="#faq" data-lang="mr">प्रश्नोत्तरे</a></li>
+          <li><a href="#order" data-lang="en">Order & Pay</a><a href="#order" data-lang="mr">ऑर्डर व पेमेंट</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title" data-lang="en">Contact & Order</h4>
+        <h4 class="footer-title" data-lang="mr">संपर्क आणि ऑर्डर</h4>
+        <ul class="footer-links">
+          <li>📞 <a href="tel:+919420562490">+91 9420562490</a></li>
+          <li>💬 <a href="https://wa.me/919420562490?text=Hello%20Mycorise%20Mushroom%20Farm!%20I%20have%20a%20query%20regarding%20mushrooms." target="_blank">WhatsApp Queries & Help</a></li>
+          <li>📍 <span data-lang="en">Mycorise Mushroom Farm, Maharashtra</span><span data-lang="mr">मायकोराईज मशरूम फार्म, महाराष्ट्र</span></li>
+          <li>💳 <span data-lang="en">PhonePe / UPI Accepted</span><span data-lang="mr">फोनपे / UPI स्विकारले जाईल</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 MYCORISE MUSHROOM FARM. All Rights Reserved. | 250g Pack for ₹100 (+ ₹50 std. delivery) | Phone: +91 9420562490</p>
+    </div>
+  </footer>
+
+  <!-- Floating Quick WhatsApp Button for Queries -->
+  <a href="https://wa.me/919420562490?text=Hello%20Mycorise%20Mushroom%20Farm!%20I%20have%20a%20query%20regarding%20mushrooms." class="whatsapp-float" target="_blank" title="Chat on WhatsApp for Queries & Orders">
+    💬
+  </a>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
